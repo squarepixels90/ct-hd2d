@@ -4,7 +4,7 @@
 
 **29 December 2026 · [In a New Light](#in-a-new-light)** — Our first numbered beta is here. The **311** in **0.311beta** is a nod to **March 11, 1995**, the day *Chrono Trigger* launched on Super Famicom in Japan.
 
-Choose Japanese, English or Traditional Chinese in HD-2D. All three use the same **Japanese ROM** and existing saves. [See the new screenshots](#in-a-new-light) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Report a bug](https://github.com/squarepixels90/ct-hd2d/issues/new)
+See how the same harbour looks in the morning and at sunset, then compare ice and fire on the same battlefield. [See the new screenshots](#in-a-new-light) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Report a bug](https://github.com/squarepixels90/ct-hd2d/issues/new)
 
 ## First public test release · 28 December 2026
 
@@ -26,29 +26,37 @@ I [promised in the trailer](https://www.youtube.com/watch?v=8PBFdJ-rOrk) I’d r
 
 ## In a New Light
 
-### One game, three languages
+### A day in Truce
 
-![The same choice at the Millennial Fair in English and Traditional Chinese. The pointer stays on the first answer.](screenshots/0311-dialogue.png)
+![The same frame of Truce in the morning and at sunset. Warm light travels along the cliffs, roofs and pier.](screenshots/0311-coast-light.png)
 
-At the Millennial Fair, pause on the pendant question. Open **Settings → General → Language & guides** and change the game language. The words change, but the cursor stays on your answer. English uses the US script. Switching languages doesn’t change your save or the language of the Updates page.
+Start at the pier and follow the shoreline north. Morning light picks out the white surf. At sunset, the cliffs turn gold and the water beyond the pier falls into shadow. Both shots use the same game frame.
 
-![Crono’s portrait, equipment and stats in the party menu, alongside the English Attack, Tech and Item commands in the Gato battle.](screenshots/0311-interface.png)
+![The Millennial Fair fountain in morning sunlight, then in moonlight with Crono’s lantern on.](screenshots/0311-fair-light.png)
 
-English now covers the party overview, game settings, battle commands and Tech descriptions. Some submenus and the naming keyboard are still in Japanese.
+At the Millennial Fair, switch from **Morning** to **Moonlight** and turn on **Party lantern**. Look at the paving between the stalls: a small pool of warm light follows Crono while the fountain stays blue.
 
-### Finding your way around Truce
+### Ice Sword and Fire Sword · Four ticks after impact
 
-![The world map labels Home under Present · 1000 AD. In Guardia Forest, sunlight falls between the trees around Crono.](screenshots/0311-world.png)
+![Yakra on the same stone floor four ticks after each hit, surrounded by blue shards on the left and rising embers on the right.](screenshots/0311-elements.png)
 
-Step back onto the entrance to Crono’s house. **Home** appears below the era in the upper left. Choose **Settings → General → World map → + Visited markers** to mark entrances you’ve used on the flat map. Visits reset when you load a save or restart.
+Both strikes land on Yakra in the same room. Ice Sword sends shards out along the floor. Fire Sword throws sparks upward and lights the carpet behind him. The two shots are timed from the instant Yakra loses HP.
 
-In Guardia Forest, watch the light catch the edges of the leaves as the canopy moves. During supported story scenes, the foreground and background now move independently as the camera pans.
+![Lightning forks around Yakra in the castle. Ice crystals fan out across a clearing in Guardia Forest.](screenshots/0311-spells.png)
 
-### Fire Whirl and Delta Force
+A bolt of Lightning splits into thin branches around Yakra. In the forest, Ice spreads in a low fan beneath its target. Pause with **P**, then press **F4** to compare the hit effects.
 
-![Fire Whirl throws embers and leaves above the clearing. Delta Force lights three targets with overlapping coloured arcs.](screenshots/0311-techs.png)
+### Team attacks · Fire Whirl and Delta Force
 
-Fire Whirl throws embers and leaves into the air. Delta Force draws a separate arc around each target. Under **Settings → Picture → Depth of field**, choose **Cinematic** for a short camera push on heavy hits. **Sharp** and **Subtle** keep the view steady.
+![Fire Whirl lifts embers and leaves around two enemies. Delta Force draws overlapping arcs beneath three targets.](screenshots/0311-techs.png)
+
+Fire Whirl lifts leaves into the flames. Delta Force draws a coloured arc around each target. Under **Settings → Picture → Depth of field**, choose **Cinematic** for a short camera push on heavy hits. **Sharp** and **Subtle** keep the view steady.
+
+### From the world map to the forest
+
+![The map guide labels Home in Truce. Sunlight breaks through the canopy above Crono in Guardia Forest.](screenshots/0311-world.png)
+
+Step onto the entrance to Crono’s house to see **Home** below the era. In **Settings → General → World map**, choose **+ Visited markers** to mark entrances you’ve used on the flat map. In Guardia Forest, look for the light catching the tops of the trees while the path stays in shadow.
 
 **Updating from the first test?** Open the player online and wait for **Ready for offline play**, then reopen it. Look for **0.311beta** on the launch screen, in Settings or in Updates. There’s no need to clear your browser data.
 
@@ -146,7 +154,7 @@ For offline play, wait for **Ready for offline play** before disconnecting. Keep
 
 ## About the project
 
-The player runs Snes9x in WebAssembly. Selected scenes have custom scenery and lighting. Elsewhere, the player enhances the original frame. This is a work in progress, not a full-game remake. The language options change what the player displays without patching your ROM. The trailer’s opening atlas is a montage; the gameplay and battles use preview and training modes.
+The player runs Snes9x in WebAssembly. Selected scenes have custom scenery and lighting. Elsewhere, the player enhances the original frame. This is a work in progress, not a full-game remake. The trailer’s opening atlas is a montage; the gameplay and battles use preview and training modes.
 
 With thanks to Hironobu Sakaguchi (坂口博信), Yuji Horii (堀井雄二) and Akira Toriyama (鳥山明). **In memory of Akira Toriyama, 1955–2024.**
 
