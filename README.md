@@ -2,9 +2,29 @@
 
 **[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch *Through the Ages* on YouTube](https://www.youtube.com/watch?v=8PBFdJ-rOrk)
 
+## First public test release · 28 December 2026
+
+> “Life at the bottom of the table. Day 7. Snowed.”
+
+I [promised in the trailer](https://www.youtube.com/watch?v=8PBFdJ-rOrk) I’d release the game when Manchester United climbed off the bottom of the Premier League. A 2–0 win over Nottingham Forest took us from 20th to **17th**. I never said we had to win the league.
+
+**As promised, I’ve decided to release the first public build of Chrono Trigger HD-2D for testing.** [Try it in your browser](https://ct-hd2d.pages.dev/) with your own Japanese ROM. If something looks off, [tell me what happened](https://github.com/squarepixels90/ct-hd2d/issues/new) and include the scene, your device and browser.
+
+**[Premier League](https://www.nbcsports.com/soccer/news/premier-league-table-for-2026-27-season) · Matchweek 17 · 27 December 2026**
+
+| Pos | Club | P | W | D | L | GD | Pts |
+| ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 16 | Coventry City | 17 | 5 | 1 | 11 | −19 | 16 |
+| **17** | **Manchester United** | **17** | **3** | **5** | **9** | **−12** | **14** |
+| 18 | Fulham | 17 | 2 | 7 | 8 | −12 | 13 |
+| 19 | Crystal Palace | 17 | 3 | 4 | 10 | −16 | 13 |
+| 20 | Ipswich Town | 17 | 3 | 4 | 10 | −17 | 13 |
+
+## Through the Ages
+
 What if the sunlight in Crono’s room reached all the way across the floor, but Crono still looked exactly as you remember him?
 
-This is my unofficial HD-2D browser player for the Japanese Super Famicom edition of *Chrono Trigger*. It keeps the original character sprites and game logic, then builds light, depth and reflections around them. **Bring your own Japanese ROM** (`.sfc` or ZIP). It stays on your device.
+This is my unofficial HD-2D browser player for the Japanese Super Famicom edition of *Chrono Trigger*. It keeps the original character sprites and game logic, then builds light, depth and reflections around them. Your ROM (`.sfc` or ZIP) stays on your device.
 
 [![Watch Through the Ages — the HD-2D map of Truce beside a clock face](screenshots/through-the-ages.jpg)](https://www.youtube.com/watch?v=8PBFdJ-rOrk)
 
@@ -97,9 +117,5 @@ For offline play, wait for **Ready for offline play** before disconnecting. Keep
 The player runs Snes9x in WebAssembly. Selected scenes have custom scenery and lighting. Elsewhere, the player enhances the original frame. This is a work in progress, not a full-game remake or a translation patch. The trailer’s opening atlas is a montage; the gameplay and battles use preview and training modes.
 
 With thanks to Hironobu Sakaguchi (坂口博信), Yuji Horii (堀井雄二) and Akira Toriyama (鳥山明). **In memory of Akira Toriyama, 1955–2024.**
-
-> “Life at the bottom of the table. Day 7. Snowed.”
->
-> — [SquarePixels, *Through the Ages*](https://www.youtube.com/watch?v=8PBFdJ-rOrk). I joked that the release would have to wait for Manchester United to climb off the bottom. The browser preview is live now.
 
 Independent, noncommercial fan project. Not affiliated with or endorsed by Square Enix. *Chrono Trigger* and its original artwork belong to their respective rights holders. No game ROM is included.
