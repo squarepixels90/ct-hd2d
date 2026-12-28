@@ -12,7 +12,7 @@ The [90-second trailer](https://www.youtube.com/watch?v=8PBFdJ-rOrk) pairs each 
 
 ## What changes in HD-2D?
 
-Each pair below shows **the same instant** in the player. Try it yourself: press **P** to pause, then **Space** to switch between Original and HD-2D.
+Every **Original / HD-2D** pair shows the same instant in the player. Try it yourself: press **P** to pause, then **Space** to switch between Original and HD-2D.
 
 ### Morning in Truce
 
@@ -32,6 +32,43 @@ Look at the paving around Crono. Choose **Moonlight** to wash the fountain and a
 
 Follow the pier out to the ship. The flat band of blue becomes a moving surface that catches the light. The camera tilts to show the rise of the cliffs behind the harbour. Press **V** to try the 3D view on supported maps. [Watch at 0:22](https://www.youtube.com/watch?v=8PBFdJ-rOrk&t=22s)
 
+<details>
+<summary><strong>Two more comparisons: the closed curtains and Guardia Forest</strong></summary>
+
+#### Before the curtains open
+
+![Original and HD-2D: Crono’s mother stands beside the bed while light filters through the closed curtains](screenshots/dawn-comparison.png)
+
+The opening pendulum now swings against the original black background. In the bedroom, the light stays cool and dim until Crono’s mother opens the curtains. Compare the narrow stripes on the floor here with the broad sunbeam in [Morning in Truce](#morning-in-truce).
+
+#### Under the canopy
+
+![Original and HD-2D: Crono on a forest path beneath layered trees and shafts of light](screenshots/grove-comparison.png)
+
+The angled camera separates the branches in the foreground from the path beneath them. Patches of sunlight break through the canopy. [Watch at 0:26](https://www.youtube.com/watch?v=8PBFdJ-rOrk&t=26s)
+
+</details>
+
+## Battle effects
+
+These captures come from the HD-2D player’s battle previews. To see what the effects add, pause with **P** and press **F4** to toggle trails and hit sparks. For the full effect, turn on **Depth & lighting**, **Spell and impact lighting** and **Light reflections** in Settings.
+
+### Delta Force · Three targets, one attack
+
+![Original and HD-2D: Crono, Marle and Lucca face three enemies. Coloured rings spread across the ground beneath all three in HD-2D.](screenshots/delta-force-comparison.png)
+
+Look between the three enemies. As Delta Force lands, blue, gold and violet light spreads across the grass. The rings overlap in the middle of the clearing, but you can still see each enemy’s outline. [Watch the Triple Tech at 1:01](https://www.youtube.com/watch?v=8PBFdJ-rOrk&t=61s)
+
+### Ice Sword and Fire Sword · Two ways to strike Yakra
+
+![HD-2D battle previews: Marle encases Yakra in ice for Ice Sword, while Lucca surrounds Crono’s blade with flames for Fire Sword](screenshots/swords-comparison.png)
+
+Marle and Lucca give Crono’s sword two very different effects. The clearest difference comes just **after** the strike, when the large spell sprites disappear. [Watch both attacks at 0:55](https://www.youtube.com/watch?v=8PBFdJ-rOrk&t=55s)
+
+![Close-ups eight ticks after each hit: a pale blue arc and ice fragments on the left, an orange streak and warm reflections on the right](screenshots/sword-impact-comparison.png)
+
+These close-ups show the floor eight game ticks after each hit. Ice Sword leaves a pale blue arc and scattered shards. Fire Sword draws a hot orange curve across the same stones.
+
 ### Fire Whirl in Guardia Forest
 
 ![Original and HD-2D: Crono and Lucca perform Fire Whirl, with orange light spilling onto the forest floor](screenshots/fire-comparison.png)
@@ -39,19 +76,11 @@ Follow the pier out to the ship. The flat band of blue becomes a moving surface 
 Watch the grass just outside the circle of fire. As Crono spins through Lucca’s flames, the glow spreads beyond the original effect and lights the clearing. The battle commands and HP values stay in sync. [Watch at 0:51](https://www.youtube.com/watch?v=8PBFdJ-rOrk&t=51s)
 
 <details>
-<summary><strong>Two more comparisons: the pendulum and Guardia Forest</strong></summary>
+<summary><strong>Lightning: the flash and the afterglow</strong></summary>
 
-#### The opening pendulum
+![Two HD-2D frames: lightning strikes Yakra in a darkened room, then a golden ring spreads across the stone floor](screenshots/lightning-comparison.png)
 
-![Original brass pendulum against black and the same pendulum over a detailed clock dial in HD-2D](screenshots/clock-comparison.png)
-
-The brass pendulum is the original sprite. A new dial and gears sit behind it, and the light follows its swing.
-
-#### Under the canopy
-
-![Original and HD-2D: Crono on a forest path beneath layered trees and shafts of light](screenshots/grove-comparison.png)
-
-The angled camera separates the branches in the foreground from the path beneath them. Patches of sunlight break through the canopy. [Watch at 0:26](https://www.youtube.com/watch?v=8PBFdJ-rOrk&t=26s)
+The room goes dark around the bolt. Once it clears, a ring of light spreads from Yakra’s feet across the edge of the carpet. Both shots are from the same cast.
 
 </details>
 
