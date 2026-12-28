@@ -1,6 +1,10 @@
-# Chrono Trigger HD-2D
+# Chrono Trigger HD-2D · 0.311beta
 
 **[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch *Through the Ages* on YouTube](https://www.youtube.com/watch?v=8PBFdJ-rOrk)
+
+**29 December 2026 · [In a New Light](#in-a-new-light)** — Our first numbered beta is here. The **311** in **0.311beta** is a nod to **March 11, 1995**, the day *Chrono Trigger* launched on Super Famicom in Japan.
+
+Choose Japanese, English or Traditional Chinese in HD-2D. All three use the same **Japanese ROM** and existing saves. [See the new screenshots](#in-a-new-light) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Report a bug](https://github.com/squarepixels90/ct-hd2d/issues/new)
 
 ## First public test release · 28 December 2026
 
@@ -20,6 +24,34 @@ I [promised in the trailer](https://www.youtube.com/watch?v=8PBFdJ-rOrk) I’d r
 | 19 | Crystal Palace | 17 | 3 | 4 | 10 | −16 | 13 |
 | 20 | Ipswich Town | 17 | 3 | 4 | 10 | −17 | 13 |
 
+## In a New Light
+
+### One game, three languages
+
+![The same choice at the Millennial Fair in English and Traditional Chinese. The pointer stays on the first answer.](screenshots/0311-dialogue.png)
+
+At the Millennial Fair, pause on the pendant question. Open **Settings → General → Language & guides** and change the game language. The words change, but the cursor stays on your answer. English uses the US script. Switching languages doesn’t change your save or the language of the Updates page.
+
+![Crono’s portrait, equipment and stats in the party menu, alongside the English Attack, Tech and Item commands in the Gato battle.](screenshots/0311-interface.png)
+
+English now covers the party overview, game settings, battle commands and Tech descriptions. Some submenus and the naming keyboard are still in Japanese.
+
+### Finding your way around Truce
+
+![The world map labels Home under Present · 1000 AD. In Guardia Forest, sunlight falls between the trees around Crono.](screenshots/0311-world.png)
+
+Step back onto the entrance to Crono’s house. **Home** appears below the era in the upper left. Choose **Settings → General → World map → + Visited markers** to mark entrances you’ve used on the flat map. Visits reset when you load a save or restart.
+
+In Guardia Forest, watch the light catch the edges of the leaves as the canopy moves. During supported story scenes, the foreground and background now move independently as the camera pans.
+
+### Fire Whirl and Delta Force
+
+![Fire Whirl throws embers and leaves above the clearing. Delta Force lights three targets with overlapping coloured arcs.](screenshots/0311-techs.png)
+
+Fire Whirl throws embers and leaves into the air. Delta Force draws a separate arc around each target. Under **Settings → Picture → Depth of field**, choose **Cinematic** for a short camera push on heavy hits. **Sharp** and **Subtle** keep the view steady.
+
+**Updating from the first test?** Open the player online and wait for **Ready for offline play**, then reopen it. Look for **0.311beta** on the launch screen, in Settings or in Updates. There’s no need to clear your browser data.
+
 ## Through the Ages
 
 What if the sunlight in Crono’s room reached all the way across the floor, but Crono still looked exactly as you remember him?
@@ -32,7 +64,7 @@ The [90-second trailer](https://www.youtube.com/watch?v=8PBFdJ-rOrk) pairs each 
 
 ## What changes in HD-2D?
 
-Every **Original / HD-2D** pair shows the same instant in the player. Try it yourself: press **P** to pause, then **Space** to switch between Original and HD-2D.
+The earlier gallery below shows the first public test. Every **Original / HD-2D** pair shows the same instant in the player. Try it yourself: press **P** to pause, then **Space** to switch between Original and HD-2D.
 
 ### Morning in Truce
 
@@ -114,7 +146,7 @@ For offline play, wait for **Ready for offline play** before disconnecting. Keep
 
 ## About the project
 
-The player runs Snes9x in WebAssembly. Selected scenes have custom scenery and lighting. Elsewhere, the player enhances the original frame. This is a work in progress, not a full-game remake or a translation patch. The trailer’s opening atlas is a montage; the gameplay and battles use preview and training modes.
+The player runs Snes9x in WebAssembly. Selected scenes have custom scenery and lighting. Elsewhere, the player enhances the original frame. This is a work in progress, not a full-game remake. The language options change what the player displays without patching your ROM. The trailer’s opening atlas is a montage; the gameplay and battles use preview and training modes.
 
 With thanks to Hironobu Sakaguchi (坂口博信), Yuji Horii (堀井雄二) and Akira Toriyama (鳥山明). **In memory of Akira Toriyama, 1955–2024.**
 
