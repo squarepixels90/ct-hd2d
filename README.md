@@ -2,7 +2,7 @@
 
 An unofficial browser player for the Japanese Super Famicom edition of *Chrono Trigger*. The original game still runs underneath. Switch views with **Space** and the same sprites, dialogue and battle timing carry over into a scene with new lighting, shadows and depth.
 
-**Project preview** · Work in progress · Web demo coming later
+**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · Work in progress
 
 ## Morning in Truce
 
@@ -26,9 +26,11 @@ The player runs Snes9x in WebAssembly. In selected rooms, it draws the game's mo
 
 This is a visual experiment, not a full-game remake or a translation patch. The outdoor and battle shots above use the player's scene previews.
 
-## Availability
+## Playing in your browser
 
-This repository currently contains the project introduction and screenshots. There is no hosted player or public download yet. The player requires your own Japanese Super Famicom copy of *Chrono Trigger* (`.sfc` or a ZIP containing it). No game ROM is included.
+Open either player and select your own Japanese Super Famicom copy of *Chrono Trigger* (`.sfc` or a ZIP containing it). The game runs locally in your browser. Your ROM is not uploaded, and no game ROM is included.
+
+For offline play, wait for **Ready for offline play** before disconnecting. Keep your ROM on the device. In HD-2D, use **Settings → Saves → Export save** before switching browsers or clearing site data.
 
 ---
 
