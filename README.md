@@ -1,10 +1,38 @@
 # Chrono Trigger HD-2D · 0.311beta
 
-**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch the release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Latest screenshots](#footsteps-and-shadows)
+**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch the release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Latest screenshots](#returning-from-the-world-map)
 
-**30 December 2026 · 0.311beta** — Watch water ripple behind Marle’s heel, see how the light changes under the trees, or [pick up a previous journey](#continue-your-journey).
+## Returning from the world map
+
+**30 December 2026 · 0.311beta** — In 600 A.D., walk from Guardia Forest to the castle, speak to the guards and head back. The sunlight should still reach the path when you return.
+
+![Guardia Forest after the return trip. The previous build loses the canopy lighting; the update restores shafts of light across the path.](screenshots/0311-return-forest.png)
+
+Both sides show the same moment with HD-2D turned on. In the previous build, the player sometimes mistook data left over from the world map for an open menu. It skipped the HD background even though you were back in control.
+
+![Truce Canyon at the same point after re-entry. The updated build restores light on the cliffs and texture in the ravine.](screenshots/0311-return-canyon.png)
+
+In Truce Canyon, look at the ravine to Crono’s right and the rock face above him. In Zeal, leave Enhasa and walk back in. The soft light on the tiled floor should return with you.
+
+![The floating islands of Zeal, then the illuminated floor and bookshelves inside Enhasa after returning from the world map.](screenshots/0311-return-zeal.png)
+
+We tested **53 routes through 79 rooms**, including 113 transitions. On 19 routes, the player now recognises backgrounds it previously missed. The other 34 kept their previous results. These checks cover specific routes, not a full playthrough.
+
+**In battle**, more of the exposed ground stays lit when an attack changes the colours and scrolls the background at the same time. Spells, flashes and command windows stay in front. We're still checking some longer battle sequences.
+
+### Report a missing background
+
+1. With the game loaded, open **Settings → Advanced → Debug → Scene check** and choose **Start check**.
+2. Return to play and repeat the crossing or attack. Open the same panel and choose **Stop check → Save report** before reloading.
+3. [Open an issue](https://github.com/squarepixels90/ct-hd2d/issues/new) with the location, what you did, and your browser and device. You can attach the saved report. Please don’t attach a ROM or save file.
+
+Scene check is off by default. It records scene identifiers, timing and how the player drew each scene. Nothing is sent automatically. The report contains no pictures, audio, button presses or saves.
+
+[Earlier today: Footsteps and shadows](#footsteps-and-shadows) · [Save recovery](#continue-your-journey) · [Release trailer](#a-day-at-the-fair)
 
 ## Footsteps and shadows
+
+**30 December 2026 · 0.311beta** — Watch water ripple behind Marle’s heel, see how the light changes under the trees, or [pick up a previous journey](#continue-your-journey).
 
 ![The same step in three surface tests: a ripple in shallow water, bending grass and a print in snow.](screenshots/0311-footsteps.png)
 
