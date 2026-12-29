@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 412" width="1080" height="412" role="img" aria-labelledby="title detail">
+<title id="title">One-minute scroll tests</title><desc id="detail">WebKit displayed fps for three paired runs. Build 191 was slower in the first two runs and faster in the third.</desc>
+<rect width="1080" height="412" rx="18" fill="#0C1B29"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38" y="52" fill="#F5F1E4" font-size="34" text-anchor="start" font-weight="700">One minute of scrolling</text>
+<text x="38" y="91" fill="#B1C8CE" font-size="21" text-anchor="start" font-weight="400">WebKit   /   Displayed frames per second   /   Higher is better</text>
+<rect x="752" y="37" width="17" height="17" rx="3" fill="#FFCE83"/>
+<text x="778" y="53" fill="#FFCE83" font-size="21" text-anchor="start" font-weight="700">Build 188</text>
+<rect x="902" y="37" width="17" height="17" rx="3" fill="#65E3C5"/>
+<text x="928" y="53" fill="#65E3C5" font-size="21" text-anchor="start" font-weight="700">Build 191</text>
+<line x1="186" y1="155" x2="186" y2="329" stroke="#2B4554" stroke-width="1" stroke-dasharray="none"/>
+<text x="186" y="139" fill="#B1C8CE" font-size="19" text-anchor="middle" font-weight="400">50</text>
+<line x1="322" y1="155" x2="322" y2="329" stroke="#2B4554" stroke-width="1" stroke-dasharray="none"/>
+<text x="322" y="139" fill="#B1C8CE" font-size="19" text-anchor="middle" font-weight="400">52</text>
+<line x1="458" y1="155" x2="458" y2="329" stroke="#2B4554" stroke-width="1" stroke-dasharray="none"/>
+<text x="458" y="139" fill="#B1C8CE" font-size="19" text-anchor="middle" font-weight="400">54</text>
+<line x1="594" y1="155" x2="594" y2="329" stroke="#2B4554" stroke-width="1" stroke-dasharray="none"/>
+<text x="594" y="139" fill="#B1C8CE" font-size="19" text-anchor="middle" font-weight="400">56</text>
+<line x1="730" y1="155" x2="730" y2="329" stroke="#2B4554" stroke-width="1" stroke-dasharray="none"/>
+<text x="730" y="139" fill="#B1C8CE" font-size="19" text-anchor="middle" font-weight="400">58</text>
+<line x1="866" y1="155" x2="866" y2="329" stroke="#2B4554" stroke-width="1" stroke-dasharray="none"/>
+<text x="866" y="139" fill="#B1C8CE" font-size="19" text-anchor="middle" font-weight="400">60</text>
+<text x="38" y="192" fill="#F5F1E4" font-size="23" text-anchor="start" font-weight="400">Run 1</text>
+<circle cx="792.4" cy="172" r="7" fill="#FFCE83"/>
+<text x="806.4" y="179" fill="#FFCE83" font-size="20" text-anchor="start" font-weight="700">58.92</text>
+<circle cx="609.7" cy="197" r="7" fill="#65E3C5"/>
+<text x="623.7" y="204" fill="#65E3C5" font-size="20" text-anchor="start" font-weight="700">56.23</text>
+<text x="38" y="252" fill="#F5F1E4" font-size="23" text-anchor="start" font-weight="400">Run 2</text>
+<circle cx="806.1" cy="232" r="7" fill="#FFCE83"/>
+<text x="820.1" y="239" fill="#FFCE83" font-size="20" text-anchor="start" font-weight="700">59.12</text>
+<circle cx="798.9" cy="257" r="7" fill="#65E3C5"/>
+<text x="812.9" y="264" fill="#65E3C5" font-size="20" text-anchor="start" font-weight="700">59.01</text>
+<text x="38" y="312" fill="#F5F1E4" font-size="23" text-anchor="start" font-weight="400">Run 3</text>
+<circle cx="218.4" cy="292" r="7" fill="#FFCE83"/>
+<text x="232.4" y="299" fill="#FFCE83" font-size="20" text-anchor="start" font-weight="700">50.48</text>
+<circle cx="524.4" cy="317" r="7" fill="#65E3C5"/>
+<text x="538.4" y="324" fill="#65E3C5" font-size="20" text-anchor="start" font-weight="700">54.98</text>
+<line x1="38" y1="350" x2="1042" y2="350" stroke="#2B4554" stroke-width="1" stroke-dasharray="none"/>
+<text x="38" y="389" fill="#F5F1E4" font-size="23" text-anchor="start" font-weight="400">Median across runs</text>
+<text x="1038" y="389" fill="#F5F1E4" font-size="26" text-anchor="end" font-weight="700">58.92 fps   →   56.23 fps</text>
+</g></svg>

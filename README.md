@@ -1,6 +1,26 @@
 # Chrono Trigger HD-2D · 0.311beta
 
-**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch the release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Latest screenshots](#returning-from-the-world-map)
+**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Screenshots](#returning-from-the-world-map) · [Engineering notes & test data](engineering/README.md)
+
+**Can we change the way light falls through Guardia Forest without changing a single battle outcome?** That’s the experiment behind this fan project. Bring your own Japanese ROM, load it in the browser and press **Space** to compare the original picture with HD-2D while you play.
+
+We use AI to help write code and tests. During play, Snes9x runs the original game locally in WebAssembly. The renderer reads the live scene, works out which pixels belong to the ground, sprites and menus, and applies light and depth where they belong. No AI service generates the frames or decides what happens next.
+
+## Engineering notes · 27–30 December
+
+- **27–28 Dec · Footsteps and attacks.** A ripple should stop at the riverbank. A sword flash should start when damage lands, not when you select Attack. We tied the effects to the surface underfoot and the game’s hit timing.
+- **29 Dec · Camera and saves.** We tested that the camera can move behind a stationary dialogue box, then upgraded an installed player and checked that the manual save stayed byte-for-byte identical and Continue worked offline.
+- **30 Dec · World-map crossings.** Loading the forest directly looked fine. Walking back from the castle exposed a bug. Testing **53 routes across 79 rooms** caught missing HD backgrounds on **19 routes**. [See the same walk before and after the fix](#returning-from-the-world-map).
+
+### What did the fix cost?
+
+![WebKit frame intervals before and after the fix. Four scenes met the 18 ms target. Forest Maze rose from 17 to 24 ms, Kajar from 18 to 23 ms and Zeal from 18 to 28 ms.](engineering/return-pacing.svg)
+
+The old build sometimes looked faster because it skipped the lighting. With it restored, **four of seven** WebKit scenes met our 18 ms target. Zeal was the slowest. Chrome Canvas and WebGL measured 16.7–16.8 ms across these seven scenes in a single paired run each.
+
+These are Linux browser tests, not phone benchmarks. The chart shows the 95th percentile: roughly 95% of the measured intervals were at or below the plotted time. Builds 188 and 191 are development snapshots of **0.311beta**.
+
+**[How we tested the game](engineering/README.md)** · [All 39 timing comparisons](engineering/frame-pacing.csv) · [Route results](engineering/route-checks.csv) · [One-minute scrolling tests](engineering/README.md#one-minute-of-scrolling)
 
 ## Returning from the world map
 
