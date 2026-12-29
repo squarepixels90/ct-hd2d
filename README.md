@@ -1,6 +1,32 @@
 # Chrono Trigger HD-2D · 0.311beta
 
-**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch the release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Latest screenshots](#back-to-guardia)
+**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch the release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Latest screenshots](#footsteps-and-shadows)
+
+**30 December 2026 · 0.311beta** — Watch water ripple behind Marle’s heel, see how the light changes under the trees, or [pick up a previous journey](#continue-your-journey).
+
+## Footsteps and shadows
+
+![The same step in three surface tests: a ripple in shallow water, bending grass and a print in snow.](screenshots/0311-footsteps.png)
+
+These close-ups show the same step on three surfaces. In shallow water, droplets fall back into the wake and leave small rings. Grass springs back behind the heel. On Death Peak, powder settles around the footprint. The marks stay where the foot landed as the camera moves.
+
+![Sunbeams cross the rocky path in Truce Canyon. In Forest Maze, bright leaves frame a shaded clearing.](screenshots/0311-shade.png)
+
+Follow the cliff in Truce Canyon from its sunlit rim to the darker rock below. In Forest Maze, walk under a branch and watch the light on the party. One shoulder can pass into shade while the other is still in the sun.
+
+![Gold light on the stone steps in Enhasa and cool blue edges on the steel stairs in Arris Dome.](screenshots/0311-stairs.png)
+
+In Enhasa, a warm line separates each stone step from the shadow beneath it. Thousands of years later in Arris Dome, the same light catches a narrow steel edge. These changes leave the original paths and collision boundaries intact.
+
+**In battle**, weapon trails now follow the attacker even when another party member’s command window opens. Moving backgrounds keep their lighting through more attacks and fades. For a steady view during hits and story scenes, switch off **Settings → Picture → Cinematic camera motion**. The lighting stays on.
+
+## Continue your journey
+
+Open your Japanese ROM in the same browser and choose **Continue · Automatic** or **Load manual save**. After you start fresh, import a save or restore another journey, the next successful autosave keeps the last valid autosave under **Previous journey**.
+
+There’s room for one previous journey. Before switching devices or clearing browser data, use **Settings → Saves → Export save**. To update an installed player, open it online, wait for **Ready for offline play**, then reopen it. You don’t need to clear your saves.
+
+[Full update log](https://ct-hd2d.pages.dev/#changelog) · [Report a bug](https://github.com/squarepixels90/ct-hd2d/issues/new)
 
 ## A Day at the Fair
 
