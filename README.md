@@ -1,10 +1,18 @@
 # Chrono Trigger HD-2D · 0.311beta
 
-**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch *Through the Ages* on YouTube](https://www.youtube.com/watch?v=8PBFdJ-rOrk)
+**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch the release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Latest screenshots](#back-to-guardia)
+
+## A Day at the Fair
+
+[![Watch A Day at the Fair on YouTube. Crono and friends gather around a campfire in the woods.](screenshots/0311-a-day-at-the-fair.jpg)](https://www.youtube.com/watch?v=jvyd_4IAL4g)
+
+Crono meets Marle by a fountain. A few minutes later, she vanishes. How far would you go to find her?
+
+[Watch the one-minute trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) for a trip from the Millennial Fair to the far side of time. It mixes gameplay and training battles with scenes staged for the film. To play, open the [browser player](https://ct-hd2d.pages.dev/) and choose your own Japanese *Chrono Trigger* ROM (.sfc or ZIP). Your file stays on your device.
 
 **29 December 2026 · [In a New Light](#in-a-new-light)** — Our first numbered beta is here. The **311** in **0.311beta** is a nod to **March 11, 1995**, the day *Chrono Trigger* launched on Super Famicom in Japan.
 
-See how the same harbour looks in the morning and at sunset, then compare ice and fire on the same battlefield. [See the new screenshots](#in-a-new-light) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Report a bug](https://github.com/squarepixels90/ct-hd2d/issues/new)
+[Guardia Forest and Castle](#back-to-guardia) · [Lighting and team attacks](#in-a-new-light) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Report a bug](https://github.com/squarepixels90/ct-hd2d/issues/new)
 
 ## First public test release · 28 December 2026
 
@@ -23,6 +31,16 @@ I [promised in the trailer](https://www.youtube.com/watch?v=8PBFdJ-rOrk) I’d r
 | 18 | Fulham | 17 | 2 | 7 | 8 | −12 | 13 |
 | 19 | Crystal Palace | 17 | 3 | 4 | 10 | −16 | 13 |
 | 20 | Ipswich Town | 17 | 3 | 4 | 10 | −17 | 13 |
+
+## Back to Guardia
+
+![Crono in the sunlit clearing in Guardia Forest, then facing two beetles beneath the canopy.](screenshots/0311-guardia.png)
+
+Step off the main path into the small clearing. The canopy now casts the same dappled light there as in the rest of Guardia Forest. The two-beetle fight uses the full battle display, with a target for each beetle.
+
+![Guards stop Crono in Guardia Castle in 1000 A.D. The Queen speaks from the steps in 600 A.D.](screenshots/0311-castle.png)
+
+In Guardia Castle, the camera keeps its angle when someone speaks. The dialogue box stays flat at the top or bottom of the screen while the scene behind it keeps its depth and lighting.
 
 ## In a New Light
 
