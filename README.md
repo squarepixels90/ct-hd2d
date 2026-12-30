@@ -15,7 +15,7 @@ This unofficial browser player adds light, depth and reflections to the Japanese
 ## Start playing
 
 1. Open [HD-2D](https://ct-hd2d.pages.dev/) or [Classic](https://ct-hd2d.pages.dev/classic/) in your browser. You don’t need to download the GitHub repository.
-2. Choose your Japanese ROM. In HD-2D, press **P** to pause, then **Space** to compare the same frame in both styles. Press **V** to try the 3D camera on supported maps.
+2. Select **Open local ROM** and choose your own Japanese game file. The player reads it in your browser without uploading it. In HD-2D, press **P** to pause, then **Space** to compare the same frame in both styles. Press **V** to try the 3D camera on supported maps.
 3. For offline play, wait for **Ready for offline play** before disconnecting. To update an installed copy, open it online, wait for the same message, then reopen it.
 
 ### Continue your journey
@@ -34,6 +34,14 @@ Turn your phone sideways and enable **Theater Mode** to put the controls beside 
 </details>
 
 ## Inside 0.311beta
+
+### Depth behind the grating
+
+In 2300 A.D., look through the steel grating as you walk. The machinery below scrolls more slowly than the deck under your feet. With reduced motion enabled, the two layers keep moving together.
+
+In Kajar, the balcony rail casts a shadow over the bookshelves below. In Village Square, follow the last party member past a wooden post. Their shadow disappears behind the timber and returns as their boots clear the post.
+
+**Build 210** keeps the **0.311beta** version label. To check that your player has updated, open [Updates](https://ct-hd2d.pages.dev/#changelog) and look for **Depth behind the grating**.
 
 ### Returning from the world map
 
@@ -108,6 +116,7 @@ The trailers mix gameplay and training battles with a map montage and scenes sta
 
 | Date | Milestone |
 | :--- | :--- |
+| 31 Dec 2026 | [Build 210](#depth-behind-the-grating) · Depth beneath steel walkways and shadows that follow the party behind cover |
 | 30 Dec 2026 | [World-map returns](#returning-from-the-world-map), [footsteps](#footsteps-and-shadows) and [Scene check](#report-a-missing-background) |
 | 29 Dec 2026 | [0.311beta · In a New Light](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.311beta) — **311** honours 11 March 1995, the original Japanese release date. |
 | 28 Dec 2026 | First public test, released when Manchester United climbed off the bottom of the table. |
