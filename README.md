@@ -14,6 +14,8 @@ This unofficial browser player adds light, depth and reflections to the Japanese
 
 ## Start playing
 
+> If your browser shows a security warning, close the page. Keep Safe Browsing enabled and check [Google’s site status](https://transparencyreport.google.com/safe-browsing/search?url=ct-hd2d.pages.dev) before trying again.
+
 1. Open [HD-2D](https://ct-hd2d.pages.dev/) or [Classic](https://ct-hd2d.pages.dev/classic/) in your browser. You don’t need to download the GitHub repository.
 2. Select **Open local ROM** and choose your own Japanese game file. The player reads it in your browser without uploading it. In HD-2D, press **P** to pause, then **Space** to compare the same frame in both styles. Press **V** to try the 3D camera on supported maps.
 3. For offline play, wait for **Ready for offline play** before disconnecting. To update an installed copy, open it online, wait for the same message, then reopen it.
