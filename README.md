@@ -1,4 +1,4 @@
-# Chrono Trigger HD-2D · 0.311beta
+# Chrono Trigger HD-2D · 0.312
 
 **[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Behind the Pixels](https://www.youtube.com/watch?v=RKeQ5MaqHFk) · [Gallery](GALLERY.md) · [Performance & tests](#engineering-and-performance)
 
@@ -10,7 +10,7 @@ This unofficial browser player adds light, depth and reflections to the Japanese
 
 *The same moment in Truce, with the original picture on the left and HD-2D on the right.*
 
-[Start playing](#start-playing) · [Inside the beta](#inside-0311beta) · [Report a problem](#report-a-missing-background) · [Release history](#release-history)
+[Start playing](#start-playing) · [What’s new in 0.312](#wider-world-maps) · [Report a problem](#report-a-missing-background) · [Release history](#release-history)
 
 ## Start playing
 
@@ -35,15 +35,21 @@ Turn your phone sideways and enable **Theater Mode** to put the controls beside 
 
 </details>
 
-## Inside 0.311beta
+## Inside 0.312
+
+### Wider world maps
+
+Press **F** for fullscreen on a flat HD-2D world map. Walk past the ruined domes in the future and watch the road stretch out on either side of the party. With enough space, the view expands from 256 to 320 or 384 pixels across. The characters stay the same size.
+
+The wider view also works around the prehistoric jungle and broken ice, and in desktop Theater when both side panels fit. Keep painted terrain on and touch controls off. The opening island, towns, battles, story scenes and 3D camera keep their usual framing. WebKit software rendering keeps the original jungle width for smoother movement.
+
+**Updating from 0.311beta?** Open the player online, wait for **Ready for offline play**, then reopen it. Look for **0.312** on the launch screen or in [Updates](https://ct-hd2d.pages.dev/#changelog). Keep your browser data to preserve local saves.
 
 ### Depth behind the grating
 
 In 2300 A.D., look through the steel grating as you walk. The machinery below scrolls more slowly than the deck under your feet. With reduced motion enabled, the two layers keep moving together.
 
 In Kajar, the balcony rail casts a shadow over the bookshelves below. In Village Square, follow the last party member past a wooden post. Their shadow disappears behind the timber and returns as their boots clear the post.
-
-**Build 210** keeps the **0.311beta** version label. To check that your player has updated, open [Updates](https://ct-hd2d.pages.dev/#changelog) and look for **Depth behind the grating**.
 
 ### Returning from the world map
 
@@ -69,7 +75,7 @@ A weapon trail follows the attacker even when a teammate’s command window open
 
 For a steady view without losing the lighting, turn off **Settings → Picture → Cinematic camera motion**.
 
-[Compare team attacks and spells](GALLERY.md#battle-effects) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Release notes](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.311beta)
+[Compare team attacks and spells](GALLERY.md#battle-effects) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Release notes](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.312)
 
 ## Engineering and performance
 
@@ -118,6 +124,7 @@ The trailers mix gameplay and training battles with a map montage and scenes sta
 
 | Date | Milestone |
 | :--- | :--- |
+| 31 Dec 2026 | [0.312 · Wider world maps](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.312) · Up to 50% more terrain in supported regions |
 | 31 Dec 2026 | [Build 210](#depth-behind-the-grating) · Depth beneath steel walkways and shadows that follow the party behind cover |
 | 30 Dec 2026 | [World-map returns](#returning-from-the-world-map), [footsteps](#footsteps-and-shadows) and [Scene check](#report-a-missing-background) |
 | 29 Dec 2026 | [0.311beta · In a New Light](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.311beta) — **311** honours 11 March 1995, the original Japanese release date. |

@@ -1,6 +1,6 @@
 # What changes when Crono walks back?
 
-[Play the beta](https://ct-hd2d.pages.dev/) · [Back to the gallery](../README.md#returning-from-the-world-map) · **0.311beta · 27–30 December 2026**
+[Open the player](https://ct-hd2d.pages.dev/) · [Back to the gallery](../README.md#returning-from-the-world-map) · **0.311beta · 27–30 December 2026**
 
 ## Behind the Pixels
 
