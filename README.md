@@ -1,6 +1,6 @@
 # Chrono Trigger HD-2D · 0.311beta
 
-**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Watch the trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Screenshot gallery](GALLERY.md) · [Performance & tests](#engineering-and-performance)
+**[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Behind the Pixels](https://www.youtube.com/watch?v=RKeQ5MaqHFk) · [Gallery](GALLERY.md) · [Performance & tests](#engineering-and-performance)
 
 **What if sunlight reached across Crono’s bedroom, but Crono still looked exactly as you remember him?**
 
@@ -62,6 +62,16 @@ For a steady view without losing the lighting, turn off **Settings → Picture �
 [Compare team attacks and spells](GALLERY.md#battle-effects) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Release notes](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.311beta)
 
 ## Engineering and performance
+
+### Behind the Pixels · Technical documentary
+
+[![Watch Behind the Pixels on YouTube: Crono crosses the same forest path in the original and HD-2D views.](screenshots/behind-the-pixels.jpg)](https://www.youtube.com/watch?v=RKeQ5MaqHFk)
+
+**[How We Brought Chrono Trigger into 2026 Without Rewriting the Game](https://www.youtube.com/watch?v=RKeQ5MaqHFk)** · 4:30 · English captions
+
+Why did we put hundreds of redrawn poses back in the archive? Can we draw half as many frames without slowing down a battle? Follow one game frame from the original ROM to the finished picture, or [jump to a chapter](engineering/README.md#behind-the-pixels).
+
+### How the player works
 
 Snes9x runs the game locally in WebAssembly. The renderer reads the live scene to distinguish ground, sprites and menus. Selected locations have custom scenery; elsewhere the player enhances the original frame. We use AI to help write code and tests. No AI service generates gameplay frames or decides battle outcomes.
 

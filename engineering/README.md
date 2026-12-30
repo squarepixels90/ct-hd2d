@@ -2,6 +2,24 @@
 
 [Play the beta](https://ct-hd2d.pages.dev/) · [Back to the gallery](../README.md#returning-from-the-world-map) · **0.311beta · 27–30 December 2026**
 
+## Behind the Pixels
+
+[Watch the technical documentary](https://www.youtube.com/watch?v=RKeQ5MaqHFk) · 4:30 · English narration and captions
+
+| Jump to | What to watch for |
+| :--- | :--- |
+| [0:00 · The same footsteps](https://www.youtube.com/watch?v=RKeQ5MaqHFk&t=0s) | Follow Crono’s feet as the light changes around him. |
+| [0:20 · The original game](https://www.youtube.com/watch?v=RKeQ5MaqHFk&t=20s) | Where game logic ends and rendering begins. |
+| [0:51 · The redraw experiment](https://www.youtube.com/watch?v=RKeQ5MaqHFk&t=51s) | Why a few extra pixels changed familiar faces. |
+| [1:21 · Building the light](https://www.youtube.com/watch?v=RKeQ5MaqHFk&t=81s) | How water, steel and the ground beneath a sword strike catch light. |
+| [2:35 · The frame budget](https://www.youtube.com/watch?v=RKeQ5MaqHFk&t=155s) | How 30 pictures per second can still follow 60 game steps. |
+| [3:26 · Between frames](https://www.youtube.com/watch?v=RKeQ5MaqHFk&t=206s) | Can the renderer still identify the room when a spell fills the screen? |
+| [4:05 · The way we remember](https://www.youtube.com/watch?v=RKeQ5MaqHFk&t=245s) | A final walk home. |
+
+The film includes development footage and staged lighting studies. The **85.4% reduction** refers to fewer game ticks with an unverified background across five staged battles, not higher FPS. The [route tests below](#what-the-tests-count) compare a different pair of builds. The phone footage is a browser simulation, not a hardware benchmark.
+
+## The Guardia Forest bug
+
 The easiest way to miss our biggest rendering bug was to load the exact room where it happened.
 
 ![The same spot in Guardia Forest after returning from the castle, before and after the fix](../screenshots/0311-return-forest.png)
