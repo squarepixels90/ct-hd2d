@@ -1,4 +1,4 @@
-# Chrono Trigger HD-2D · 0.312
+# Chrono Trigger HD-2D · 0.313beta
 
 **[Play HD-2D](https://ct-hd2d.pages.dev/)** · [Play Classic](https://ct-hd2d.pages.dev/classic/) · [Release trailer](https://www.youtube.com/watch?v=jvyd_4IAL4g) · [Behind the Pixels](https://www.youtube.com/watch?v=RKeQ5MaqHFk) · [Gallery](GALLERY.md) · [Performance & tests](#engineering-and-performance)
 
@@ -10,7 +10,7 @@ This unofficial browser player adds light, depth and reflections to the Japanese
 
 *The same moment in Truce, with the original picture on the left and HD-2D on the right.*
 
-[Start playing](#start-playing) · [What’s new in 0.312](#wider-world-maps) · [Report a problem](#report-a-missing-background) · [Release history](#release-history)
+[Start playing](#start-playing) · [What’s new in 0.313beta](#guardia-forest-and-castle) · [Report a problem](#report-a-missing-background) · [Release history](#release-history)
 
 ## Start playing
 
@@ -35,15 +35,19 @@ Turn your phone sideways and enable **Theater Mode** to put the controls beside 
 
 </details>
 
-## Inside 0.312
+## Inside 0.313beta
 
-### Wider world maps
+### Guardia Forest and Castle
 
-Press **F** for fullscreen on a flat HD-2D world map. Walk past the ruined domes in the future and watch the road stretch out on either side of the party. With enough space, the view expands from 256 to 320 or 384 pixels across. The characters stay the same size.
+In Guardia Forest, overlapping treetops now follow the path into the side clearing and stay in place as a battle begins. Visit the castle in 600 and 1000 AD to compare the banners behind the shields. Look between the thrones for a star woven into the carpet.
 
-The wider view also works around the prehistoric jungle and broken ice, and in desktop Theater when both side panels fit. Keep painted terrain on and touch controls off. The opening island, towns, battles, story scenes and 3D camera keep their usual framing. WebKit software rendering keeps the original jungle width for smoother movement.
+- **Lighting** — Lamps brighten gradually as you walk indoors. At the fair, the leader’s lantern stays lit as visitors pass.
+- **Terrain** — WebGL and Software HD share painted snowdrifts, dunes and rooftops. Look for grass along the paths in the Forest Maze and bolts in the floor plates of Arris Dome.
+- **Framing** — All maps keep the original 256 × 224 picture from 0.312.1. Fullscreen and Theater scale it at 8:7.
 
-**Updating from 0.311beta?** Open the player online, wait for **Ready for offline play**, then reopen it. Look for **0.312** on the launch screen or in [Updates](https://ct-hd2d.pages.dev/#changelog). Keep your browser data to preserve local saves.
+**Known issue** — Intermittent flicker at the fair and indoors still needs testing in Chrome on a physical iPhone.
+
+**Updating an offline copy?** Save first, open the player online and wait for **Ready for offline play**. Reopen it and check for **0.313beta** on the launch screen or in [Updates](https://ct-hd2d.pages.dev/#changelog). Keep your browser data to preserve local saves.
 
 ### Depth behind the grating
 
@@ -75,7 +79,7 @@ A weapon trail follows the attacker even when a teammate’s command window open
 
 For a steady view without losing the lighting, turn off **Settings → Picture → Cinematic camera motion**.
 
-[Compare team attacks and spells](GALLERY.md#battle-effects) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Release notes](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.312)
+[Compare team attacks and spells](GALLERY.md#battle-effects) · [Full update log](https://ct-hd2d.pages.dev/#changelog) · [Release notes](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.313beta)
 
 ## Engineering and performance
 
@@ -124,6 +128,8 @@ The trailers mix gameplay and training battles with a map montage and scenes sta
 
 | Date | Milestone |
 | :--- | :--- |
+| 1 Jan 2027 | [0.313beta · Guardia Forest and Castle](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.313beta) · Painted terrain and steadier lighting |
+| 31 Dec 2026 | [0.312.1 · Consistent framing](https://ct-hd2d.pages.dev/#changelog) · Restored the 8:7 picture on all maps |
 | 31 Dec 2026 | [0.312 · Wider world maps](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.312) · Up to 50% more terrain in supported regions |
 | 31 Dec 2026 | [Build 210](#depth-behind-the-grating) · Depth beneath steel walkways and shadows that follow the party behind cover |
 | 30 Dec 2026 | [World-map returns](#returning-from-the-world-map), [footsteps](#footsteps-and-shadows) and [Scene check](#report-a-missing-background) |
