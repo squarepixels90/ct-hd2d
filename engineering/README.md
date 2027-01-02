@@ -1,6 +1,29 @@
-# What changes when Crono walks back?
+# Rendering and performance notes
 
-[Open the player](https://ct-hd2d.pages.dev/) · [Back to the gallery](../README.md#returning-from-the-world-map) · **0.311beta · 27–30 December 2026**
+[Open the player](https://ct-hd2d.pages.dev/) · [Back to the gallery](../README.md#returning-from-the-world-map) · [Battle lighting · 2 January](#when-the-battle-menu-opens) · [World-map returns · 27–30 December](#the-guardia-forest-bug)
+
+## When the battle menu opens
+
+**0.313beta · 2 January 2027 · Player `45d0cacbb9aa`**
+
+Our first check asked whether a background was present. It passed even when the command window opened and the metal floor lost its reflections. [Compare the same battle frame](../GALLERY.md#what-survives-the-switch-to-battle).
+
+Once the player confirms the map against the original frame, walking and battle now share the terrain renderer. They keep separate caches. Characters and menus are protected, and attacks draw over the scenery. A dedicated boss scene still uses its own background.
+
+- **Six encounters:** All 7,466,951 exposed terrain samples matched the walking renderer. We checked another 3,660,345 protected samples, including actors and command windows. The comparison excludes fades, full-screen overlays and temporary palette flashes where applicable.
+- **Three moving rooms:** We shifted the background through 256 offsets in each room to check that bridge fittings and lift machinery followed their platforms.
+- **Room survey:** The new details appeared in 264 of 2,599 camera views, covering 89 of 463 room records. These counts measure only the new layer. Story events can change a room’s layout.
+
+### Frame timing with the new details
+
+Desktop WebGL, 16 warm-up frames followed by 96 measured frames per case. Each build contributed 1,536 measured intervals. The table shows the highest per-scene 95th percentile, not an average across scenes.
+
+| Scenes | Draw time, before → after | Frame interval, before → after | Intervals over 25 ms, before → after |
+| :--- | ---: | ---: | ---: |
+| 7 walking routes | 13.0 → 13.2 ms | 16.8 → 16.8 ms | 0 → 0 |
+| 9 combat samples | 8.4 → 8.3 ms | 16.8 → 16.8 ms | 0 → 0 |
+
+These runs compare builds 255 and 257. **Entering a scene still costs more.** The slowest initial draw rose from 109.0 to 112.8 ms. During warm-up, one draw on the lava bridge crossed 25 ms in each build (36.7 → 38.8 ms). The steady frame intervals above do not include those draws. A physical iPhone and a full story playthrough remain untested.
 
 ## Behind the Pixels
 
@@ -19,6 +42,8 @@
 The film includes development footage and staged lighting studies. The **85.4% reduction** refers to fewer game ticks with an unverified background across five staged battles, not higher FPS. The [route tests below](#what-the-tests-count) compare a different pair of builds. The phone footage is a browser simulation, not a hardware benchmark.
 
 ## The Guardia Forest bug
+
+**0.311beta · 27–30 December 2026**
 
 The easiest way to miss our biggest rendering bug was to load the exact room where it happened.
 

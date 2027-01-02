@@ -2,9 +2,35 @@
 
 [Back to the project](README.md) · [Play HD-2D](https://ct-hd2d.pages.dev/) · [Engineering notes](engineering/README.md)
 
-[Original vs HD-2D](#original-vs-hd-2d) · [Light and terrain](#light-and-terrain) · [World-map returns](#returning-from-the-world-map) · [Battle effects](#battle-effects)
+[Through the windows](#through-the-windows) · [Original vs HD-2D](#original-vs-hd-2d) · [Light and terrain](#light-and-terrain) · [World-map returns](#returning-from-the-world-map) · [Battle effects](#battle-effects)
 
 **How to read the pairs.** *Original / HD-2D* shows the same instant with the renderer off and on. *Before / After* compares two builds with HD-2D enabled in both. Other pairs show different lighting settings, locations or attacks. To compare a frame yourself, press **P** to pause and **Space** to switch views.
+
+## Through the windows
+
+**2 January 2027 · 0.313beta** · Both sides use HD-2D. The numbers above each frame identify development builds. Each pair uses the same game input and camera position. [See the palace windows in Zeal](README.md#through-the-windows).
+
+### What moves with the room?
+
+![Town interior before and after: curtains and flowers frame the sunlit window on the right](screenshots/0313-window.jpg)
+
+In this town preview, the light already falls across the floor on the left. On the right, the curtains and flowers catch the breeze even when the camera stands still.
+
+![Tyrano Lair before and after: chains hang from the stone bridge on both sides of the party](screenshots/0313-bridge.jpg)
+
+The lava and the bridge scroll independently. The chains follow the stonework, so the supports stay put as the party crosses.
+
+### What survives the switch to battle?
+
+![The same command window and party in both frames, with blue light reflected on the machinery in the newer build](screenshots/0313-battle.jpg)
+
+The battle on the left still has a floor. What disappeared was the blue light on the metal. Compare the panels below the party and the edges of the walkway.
+
+![Ocean Palace battle before and after: three blue portholes behind the enemies open onto the water](screenshots/0313-ocean.jpg)
+
+In Ocean Palace, look above the enemies. Fish and bubbles move behind the glass, even while the party is in battle.
+
+[How we checked the terrain without comparing the menus](engineering/README.md#when-the-battle-menu-opens)
 
 ## Original vs HD-2D
 

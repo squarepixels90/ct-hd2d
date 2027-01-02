@@ -10,7 +10,7 @@ This unofficial browser player adds light, depth and reflections to the Japanese
 
 *The same moment in Truce, with the original picture on the left and HD-2D on the right.*
 
-[Start playing](#start-playing) · [What’s new in 0.313beta](#guardia-forest-and-castle) · [Report a problem](#report-a-missing-background) · [Release history](#release-history)
+[Start playing](#start-playing) · [What’s new in 0.313beta](#through-the-windows) · [Report a problem](#report-a-missing-background) · [Release history](#release-history)
 
 ## Start playing
 
@@ -36,6 +36,16 @@ Turn your phone sideways and enable **Theater Mode** to put the controls beside 
 </details>
 
 ## Inside 0.313beta
+
+### Through the windows
+
+**2 January 2027** · Walk past the windows in Zeal Palace. The islands drift behind the arches as Crono climbs the stairs. In Tyrano Lair, the opposite needs to happen: the chains must stay fixed to the bridge while the lava moves below.
+
+![Zeal Palace before and after the update, with distant islands visible through the arched windows on the right](screenshots/0313-zeal.jpg)
+
+**When a battle starts**, watch the floor as the command window opens. On confirmed maps, the player now draws the same reflections, shadows and moving scenery you saw while walking. Special boss backgrounds keep their own artwork.
+
+[Compare four more scenes](GALLERY.md#through-the-windows) · [How we tested battle lighting](engineering/README.md#when-the-battle-menu-opens)
 
 ### Guardia Forest and Castle
 
@@ -95,6 +105,8 @@ Why did we put hundreds of redrawn poses back in the archive? Can we draw half a
 
 Snes9x runs the game locally in WebAssembly. The renderer reads the live scene to distinguish ground, sprites and menus. Selected locations have custom scenery; elsewhere the player enhances the original frame. We use AI to help write code and tests. No AI service generates gameplay frames or decides battle outcomes.
 
+**2 January 2027** · We compared the ground under the party in six battles with the walking view. All **7,466,951 exposed terrain samples** matched. [See the frame timings and what the test excludes](engineering/README.md#when-the-battle-menu-opens).
+
 **27–30 December 2026** · We tied effects to footsteps and confirmed hits, checked that camera motion left dialogue still, and tested save recovery across offline upgrades. Then we replayed **53 routes through 79 rooms**. Crossing the world map exposed missing backgrounds on **19 routes** that direct room loads had missed.
 
 ### What did the fix cost?
@@ -128,6 +140,7 @@ The trailers mix gameplay and training battles with a map montage and scenes sta
 
 | Date | Milestone |
 | :--- | :--- |
+| 2 Jan 2027 | [0.313beta · Through the windows](#through-the-windows) · Moving scenery and consistent lighting across battles |
 | 1 Jan 2027 | [0.313beta · Guardia Forest and Castle](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.313beta) · Painted terrain and steadier lighting |
 | 31 Dec 2026 | [0.312.1 · Consistent framing](https://ct-hd2d.pages.dev/#changelog) · Restored the 8:7 picture on all maps |
 | 31 Dec 2026 | [0.312 · Wider world maps](https://github.com/squarepixels90/ct-hd2d/releases/tag/0.312) · Up to 50% more terrain in supported regions |
